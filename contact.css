@@ -1,0 +1,9 @@
+.contact-wrapper {
+    border-radius: 5px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: auto;
+    width: 720px;
+    text-align: center;
+    background-color: rgb(69, 189, 189);
+}
